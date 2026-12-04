@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-labelledby="title">
+  <title id="title">Animated grocery store illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b31"/><stop offset="1" stop-color="#153d48"/></linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#31d0a0"/><stop offset="1" stop-color="#12a7c7"/></linearGradient>
+  </defs>
+  <rect width="420" height="190" rx="18" fill="url(#bg)"/>
+  <circle cx="55" cy="36" r="4" fill="#a4f4d2"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cx="360" cy="55" r="5" fill="#67d7fa"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+  <path d="M137 55h22l20 85h108l22-65H169" fill="none" stroke="#e7f4ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="194" cy="157" r="9" fill="#e7f4ff"><animate attributeName="r" values="8;10;8" dur="1.8s" repeatCount="indefinite"/></circle>
+  <circle cx="284" cy="157" r="9" fill="#e7f4ff"><animate attributeName="r" values="10;8;10" dur="1.8s" repeatCount="indefinite"/></circle>
+  <path d="M192 78h92l-13 45h-68z" fill="url(#bag)"/>
+  <path d="M215 78c0-26 43-26 43 0" fill="none" stroke="#a4f4d2" stroke-width="6"/>
+  <path d="M218 95v20m22-20v20m22-20v20" stroke="#e7fff7" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+  <g transform="translate(104 55)"><path d="M0 17c0-10 16-20 16-20s16 10 16 20a16 16 0 1 1-32 0" fill="#ffca55"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="2.4s" repeatCount="indefinite"/></path><path d="M16 8v20" stroke="#fff2bc" stroke-width="3"/></g>
+  <g transform="translate(319 90)"><circle cx="14" cy="14" r="14" fill="#ff7e79"><animate attributeName="r" values="12;15;12" dur="1.7s" repeatCount="indefinite"/></circle><path d="M14 1c-7 7-7 16 0 26" fill="none" stroke="#ffd2a1" stroke-width="3"/></g>
+</svg>
